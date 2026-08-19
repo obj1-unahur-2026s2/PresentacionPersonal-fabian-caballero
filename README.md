@@ -4,10 +4,11 @@
 ## Presentación Personal
 
 ### Datos Personales
-- Mi nombre es:
-- Vivo en
+- Mi nombre es: Fabián Caballero
+- Vivo en: Morón
 
 
 ### Otra Información
-- Este es mi primer contacto con github
-- Tengo un gato que se llama Timoteol
+- Este es mi primer contacto con GitHub
+- Me gusta mucho hacer deporte: juego al fútbol y al pádel
+- También me gusta jugar al ajedrez
